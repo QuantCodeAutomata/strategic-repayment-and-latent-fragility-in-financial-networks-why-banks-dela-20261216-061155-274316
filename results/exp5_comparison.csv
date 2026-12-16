@@ -1,0 +1,29 @@
+experiment,metric,paper,replication,abs_diff,verdict
+exp5,gamma_1,-0.024674,-0.024673626,3.7409764e-07,reproduced
+exp5,gamma_2,-0.073518,-0.073517712,2.8814237e-07,reproduced
+exp5,beta_1,1.062625,1.0626249,1.49757e-07,reproduced
+exp5,beta_2,1.169396,1.1693958,2.3179e-07,reproduced
+exp5,ell = -gamma_2/beta_2,0.062869,0.062868119,8.8139019e-07,reproduced
+exp5,"late charge zero-core: closed form vs numerical root (bp, abs gap)",0,6.6613381e-16,6.6613381e-16,reproduced
+exp5,"late charge uniqueness: closed form vs numerical root (bp, abs gap)",0,1.1270984e-12,1.1270984e-12,reproduced
+exp5,k_1 zero-core boundary (bp),1.03846,1.0384625,2.5113007e-06,reproduced
+exp5,k_1 uniqueness boundary (bp),1.14293,1.1429346,4.5989673e-06,reproduced
+exp5,c_1 at zero-core boundary,0.35068493,0.35068493,3.3306691e-16,reproduced
+exp5,scan: zero equilibrium exists for all k_1 below zero-core boundary,1,1,0,reproduced
+exp5,scan: no zero equilibrium for any k_1 above boundary,1,1,0,reproduced
+exp5,scan: full payment unique for all k_1 above uniqueness boundary,1,1,0,reproduced
+exp5,scan: low-payment equilibrium retained between thresholds,1,1,0,reproduced
+exp5,scan: criterion (F.1) agrees with enumeration,1,1,0,reproduced
+exp5,scan: dealer-system and full-network equilibrium counts agree,1,1,0,reproduced
+exp5,phi: zero-repayment boundary,0.029868,0.029868073,7.346075e-08,reproduced
+exp5,phi: uniqueness boundary,0.055153,0.055153051,5.1449195e-08,reproduced
+exp5,phi: radius equals one,0.132395,0.13239473,2.7188498e-07,reproduced
+exp5,radius at 6% recovery,1.063,1.062737,0.00026303845,reproduced
+exp5,full payment unique at 6% recovery,1,1,0,reproduced
+exp5,summary cut-off: funded late charge (bp),1.143,1.1429346,6.5401033e-05,reproduced
+exp5,summary cut-off: at-par sale (%),5.515,5.5153051,0.00030514492,reproduced
+exp5,scan: zero equilibrium iff phi <= zero-repayment boundary,1,1,0,reproduced
+exp5,scan: low-payment equilibrium survives between phi thresholds,1,1,0,reproduced
+exp5,scan: full payment unique above phi uniqueness boundary,1,1,0,reproduced
+exp5,scan: radius < 1 only above radius boundary,1,1,0,reproduced
+exp5,phi thresholds below nu (affine substitution valid),1,1,0,reproduced

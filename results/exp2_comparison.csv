@@ -1,0 +1,25 @@
+experiment,metric,paper,replication,abs_diff,verdict
+exp2,"c(1.44, 0.25)",0.3817805,0.38178046,3.9958671e-08,reproduced
+exp2,interval lower end (cap 1),27.636,27.635609,0.00039079917,reproduced
+exp2,interval upper end (cap 1),30.542,30.542437,0.00043680331,reproduced
+exp2,cap 0.5: band width (paper: none),0,0,0,reproduced
+exp2,cap 0.75: band width (paper: none),0,0,0,reproduced
+exp2,cap 0.75: xi cut-off at mu=1.44,0.1029,0.10290829,8.2930329e-06,reproduced
+exp2,cap 1.0: band width,2.907,2.9068276,0.00017239752,reproduced
+exp2,cap 1.0: xi cut-off at mu=1.44,0.3582,0.35819852,1.4845859e-06,reproduced
+exp2,cap 1.5: band width,14.36,14.360241,0.00024140372,reproduced
+exp2,cap 1.5: xi cut-off at mu=1.44,0.5904,0.59036544,3.4563491e-05,reproduced
+exp2,cap 2.0: band width,25.814,25.813655,0.00034479504,reproduced
+exp2,cap 2.0: xi cut-off at mu=1.44,0.699,0.69903467,3.4670029e-05,reproduced
+exp2,"Table 2 xi=0, zeta=0.500",1.649,1.6487213,0.0002787293,reproduced
+exp2,"Table 2 xi=0.5, zeta=0.500",2.25,2.25,0,reproduced
+exp2,"Table 2 xi=0, zeta=0.250",1.284,1.2840254,2.5416688e-05,reproduced
+exp2,"Table 2 xi=0.5, zeta=0.250",1.563,1.5625,0.0005,reproduced
+exp2,"Table 2 xi=0, zeta=0.167",1.182,1.1813604,0.00063958713,reproduced
+exp2,"Table 2 xi=0.5, zeta=0.167",1.361,1.3611111,0.00011111111,reproduced
+exp2,"Table 2 xi=0, zeta=0.125",1.133,1.1331485,0.00014845307,reproduced
+exp2,"Table 2 xi=0.5, zeta=0.125",1.266,1.265625,0.000375,reproduced
+exp2,closed form vs numerical root of (1-xi)c = zeta (max abs gap),0,2.220446e-15,2.220446e-15,reproduced
+exp2,max mechanical rho(M_0) over wirings,0.8,0.8,1.5543122e-15,reproduced
+exp2,corner-condition mismatches over wirings and e grid,0,0,0,reproduced
+exp2,wirings with unique mechanical clearing at every e,6,6,0,reproduced

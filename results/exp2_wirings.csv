@@ -1,0 +1,7 @@
+wiring,rho_M0,row_sum_M0,mechanical_unique_all_e,corner_condition_mismatches,grid_points_with_both_corners,n_equilibria_at_interval_midpoint
+complete,0.8,0.8,True,0,58,3
+ring,0.8,0.8,True,0,58,3
+concentrated_pairs,0.8,0.8,True,0,58,9
+random_seed11,0.8,0.8,True,0,58,3
+random_seed23,0.8,0.8,True,0,58,3
+random_seed37,0.8,0.8,True,0,58,3

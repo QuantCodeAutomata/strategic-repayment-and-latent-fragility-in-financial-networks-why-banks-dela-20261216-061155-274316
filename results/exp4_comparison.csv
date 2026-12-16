@@ -1,0 +1,49 @@
+experiment,metric,paper,replication,abs_diff,verdict
+exp4,p_bar total,550,550,0,reproduced
+exp4,rho(M_0) mechanical,0.714,0.7139186,8.1400493e-05,reproduced
+exp4,rho(M) strategic,0.755,0.75516299,0.00016299022,reproduced
+exp4,bank 1: mechanical payment,160,160,0,reproduced
+exp4,bank 1: strategic payment,160,160,0,reproduced
+exp4,bank 1: feasible at strategic inflows,160,160,0,reproduced
+exp4,bank 1: withheld,0,0,0,reproduced
+exp4,bank 2: mechanical payment,180,180,0,reproduced
+exp4,bank 2: strategic payment,157.18,157.17838,0.0016233897,reproduced
+exp4,bank 2: feasible at strategic inflows,166.58,166.57792,0.0020779343,reproduced
+exp4,bank 2: withheld,9.4,9.3995455,0.0004545446,reproduced
+exp4,bank 3: mechanical payment,67,67,0,reproduced
+exp4,bank 3: strategic payment,45.27,45.274955,0.0049545424,reproduced
+exp4,bank 3: feasible at strategic inflows,62.56,62.562462,0.0024621187,reproduced
+exp4,bank 3: withheld,17.29,17.287508,0.0024924237,reproduced
+exp4,bank 4: mechanical payment,49,49,0,reproduced
+exp4,bank 4: strategic payment,43.49,43.491175,0.0011754038,reproduced
+exp4,bank 4: feasible at strategic inflows,45.58,45.576756,0.0032435085,reproduced
+exp4,bank 4: withheld,2.09,2.0855811,0.0044189123,reproduced
+exp4,bank 5: mechanical payment,44,44,0,reproduced
+exp4,bank 5: strategic payment,44,44,0,reproduced
+exp4,bank 5: feasible at strategic inflows,44,44,0,reproduced
+exp4,bank 5: withheld,0,0,0,reproduced
+exp4,bank 6: mechanical payment,30,30,0,reproduced
+exp4,bank 6: strategic payment,30,30,0,reproduced
+exp4,bank 6: feasible at strategic inflows,30,30,0,reproduced
+exp4,bank 6: withheld,0,0,0,reproduced
+exp4,s_2 strategic fraction,0.873213,0.8732132,2.0339045e-07,reproduced
+exp4,s_3 strategic fraction,0.565937,0.56593693,6.8220012e-08,reproduced
+exp4,s_4 strategic fraction,0.790749,0.79074864,3.5629399e-07,reproduced
+exp4,total mechanical payments,530,530,0,reproduced
+exp4,total strategic payments,479.94,479.94451,0.0045065565,reproduced
+exp4,mechanical shortfall (%),3.64,3.6363636,0.0036363636,reproduced
+exp4,strategic shortfall (%),12.74,12.737362,0.0026375557,reproduced
+exp4,total withheld,28.77,28.772634,0.0026341194,reproduced
+exp4,ESR (points),9.1,9.1009988,0.00099880791,reproduced
+exp4,direct withholding SWR (points),5.23,5.231388,0.0013880217,reproduced
+exp4,network-induced capacity loss (points),3.87,3.8696108,0.0003892138,reproduced
+exp4,ESR - (SWR + capacity loss) identity gap,0,7.9936058e-15,7.9936058e-15,reproduced
+exp4,max unpaid principal at date 1 (X=170),0,0,0,reproduced
+exp4,marginal gross payment per pound at bank 2,1.917,1.917093,9.3042176e-05,reproduced
+exp4,marginal effect (finite difference) at bank 2,1.917,1.917093,9.2959047e-05,reproduced
+exp4,marginal gross payment per pound at bank 3,2.436,2.4359027,9.731141e-05,reproduced
+exp4,marginal effect (finite difference) at bank 3,2.436,2.4359026,9.7384384e-05,reproduced
+exp4,marginal gross payment per pound at bank 4,2.268,2.2680699,6.9906806e-05,reproduced
+exp4,marginal effect (finite difference) at bank 4,2.268,2.2680698,6.9806632e-05,reproduced
+exp4,marginal gross payment per pound at bank 5,1,1,0,reproduced
+exp4,marginal effect (finite difference) at bank 5,1,1,2.5247573e-09,reproduced

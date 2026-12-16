@@ -1,0 +1,38 @@
+experiment,metric,paper,replication,abs_diff,verdict
+exp1,c,0.3817805,0.38178046,3.9958671e-08,reproduced
+exp1,nu,0.2863353,0.28633535,4.5030996e-08,reproduced
+exp1,h_1,7.6356,7.6356092,9.2008266e-06,reproduced
+exp1,h_2,11.4534,11.453414,1.380124e-05,reproduced
+exp1,gamma_1,-0.024674,-0.024673626,3.7409764e-07,reproduced
+exp1,gamma_2,-0.073518,-0.073517712,2.8814237e-07,reproduced
+exp1,beta_1,1.062625,1.0626249,1.49757e-07,reproduced
+exp1,beta_2,1.169396,1.1693958,2.3179e-07,reproduced
+exp1,freeze: s_dealer1,0,0,0,reproduced
+exp1,freeze: s_dealer2,0,0,0,reproduced
+exp1,freeze: s_client,0.6,0.6,0,reproduced
+exp1,freeze: gross early payments,22,22,0,reproduced
+exp1,freeze: late interest (thousand),23.3,23.3,0,reproduced
+exp1,freeze: dealer payoff sum (thousand),-69.6,-69.59889,0.0011104969,reproduced
+exp1,intermediate: s_dealer1,0.424,0.42367307,0.00032693472,reproduced
+exp1,intermediate: s_dealer2,0.422,0.42192378,7.6222218e-05,reproduced
+exp1,intermediate: s_client,0.811,0.81096189,3.8111109e-05,reproduced
+exp1,intermediate: gross early payments,121.35,121.35326,0.0032558406,reproduced
+exp1,intermediate: late interest (thousand),13.36,13.364674,0.0046744159,reproduced
+exp1,intermediate: dealer payoff sum (thousand),-43.42,-43.416218,0.0037821585,reproduced
+exp1,full: s_dealer1,1,1,0,reproduced
+exp1,full: s_dealer2,1,1,0,reproduced
+exp1,full: s_client,1,1,0,reproduced
+exp1,full: gross early payments,255,255,0,reproduced
+exp1,full: late interest (thousand),0,0,0,reproduced
+exp1,full: dealer payoff sum (thousand),-7.99,-7.9874871,0.0025129046,reproduced
+exp1,mechanical rho(M_0),0.867,0.86659572,0.00040427979,reproduced
+exp1,mechanical rho(M_0) closed form,0.86659572,0.86659572,0,reproduced
+exp1,delayed morning payments at freeze,233,233,0,reproduced
+exp1,share delayed (%),91.4,91.372549,0.02745098,reproduced
+exp1,Gamma_0 = max g_i,1.5,1.5,0,reproduced
+exp1,H_1 at freeze,34.84,34.837467,0.0025330212,reproduced
+exp1,H_2 at freeze,40.09,40.086948,0.0030516957,reproduced
+exp1,"max unpaid principal at date 1 (X=(100,80,0,10))",0,0,0,reproduced
+exp1,threshold Dealer 1 (b1 o b2),0.423673,0.42367307,6.5276839e-08,reproduced
+exp1,threshold Dealer 2 (b2 o b1),0.421924,0.42192378,2.2221834e-07,reproduced
+exp1,crossing slope beta1*beta2,1.243,1.242629,0.00037099693,reproduced

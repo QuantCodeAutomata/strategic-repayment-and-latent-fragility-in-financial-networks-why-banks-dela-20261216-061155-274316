@@ -1,0 +1,27 @@
+experiment,metric,paper,replication,abs_diff,verdict
+exp3,coexistence interval lower end,17.636,17.635609,0.00039079917,reproduced
+exp3,coexistence interval upper end,20.521,20.5207,0.00030027278,reproduced
+exp3,diversified: rho(M_0),0.9,0.9,1.110223e-16,reproduced
+exp3,diversified: intercept g,-0.015207,-0.015206997,2.7277859e-09,reproduced
+exp3,diversified: strategic row sum m,1.028851,1.0288509,9.4736051e-08,reproduced
+exp3,diversified: uniform threshold x*,0.5271,0.52708909,1.0914473e-05,reproduced
+exp3,diversified: unique mechanical full payment at e=19 (number of fixed points),1,1,0,reproduced
+exp3,diversified: number of equilibria,3,3,0,reproduced
+exp3,diversified: number of nonuniform equilibria,0,0,0,reproduced
+exp3,concentrated: rho(M_0),0.9,0.9,1.110223e-16,reproduced
+exp3,concentrated: intercept g,-0.015207,-0.015206997,2.7277859e-09,reproduced
+exp3,concentrated: strategic row sum m,1.028851,1.0288509,9.4736051e-08,reproduced
+exp3,concentrated: uniform threshold x*,0.5271,0.52708909,1.0914473e-05,reproduced
+exp3,concentrated: unique mechanical full payment at e=19 (number of fixed points),1,1,0,reproduced
+exp3,concentrated: number of equilibria,9,9,0,reproduced
+exp3,concentrated: number of nonuniform equilibria,6,6,0,reproduced
+exp3,"concentrated: pair threshold, other pair at 0",0.6573,0.65731374,1.3736634e-05,reproduced
+exp3,"concentrated: pair threshold, other pair at 1",0.4103,0.4102499,5.0098839e-05,reproduced
+exp3,"concentrated contains (1,1,0,0)",1,1,0,reproduced
+exp3,"concentrated contains (0,0,0.6573,0.6573)",1,1,0,reproduced
+exp3,"diversified: first update, first pair",0.4786,0.47864144,4.1437254e-05,reproduced
+exp3,"diversified: first update, second pair",0.5507,0.550661,3.8999377e-05,reproduced
+exp3,"concentrated: first update, first pair",0.6215,0.62148024,1.9762065e-05,reproduced
+exp3,"concentrated: first update, second pair",0.4078,0.4078222,2.2199942e-05,reproduced
+exp3,diversified: limit is complete freeze (max |s|),0,0,0,reproduced
+exp3,"concentrated: limit is (1,1,0,0) (max abs deviation)",0,0,0,reproduced

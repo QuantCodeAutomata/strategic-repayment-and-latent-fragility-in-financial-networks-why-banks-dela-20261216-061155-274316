@@ -1,0 +1,13 @@
+network,s1,s2,s3,s4,uniform
+diversified,0,0,0,0,True
+diversified,0.52708909,0.52708909,0.52708909,0.52708909,True
+diversified,1,1,1,1,True
+concentrated,0,0,0,0,True
+concentrated,0,0,0.65731374,0.65731374,False
+concentrated,0,0,1,1,False
+concentrated,0.4102499,0.4102499,1,1,False
+concentrated,0.52708909,0.52708909,0.52708909,0.52708909,True
+concentrated,0.65731374,0.65731374,0,0,False
+concentrated,1,1,0,0,False
+concentrated,1,1,0.4102499,0.4102499,False
+concentrated,1,1,1,1,True
