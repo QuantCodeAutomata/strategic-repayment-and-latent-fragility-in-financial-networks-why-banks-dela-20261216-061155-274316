@@ -1,0 +1,52 @@
+experiment,metric,paper,replication,abs_diff,verdict
+exp6,Q_Dealer 1,10.0673,10.067301,6.5000738e-07,reproduced
+exp6,Q_Dealer 2,10.64109,10.641094,4.2066759e-06,reproduced
+exp6,Q_Correspondent is infinite,1,1,0,reproduced
+exp6,Q_Client bank is infinite,1,1,0,reproduced
+exp6,Table 5 Dealer 1: s_dealer1 at 10.25,1,1,0,reproduced
+exp6,Table 5 Dealer 1: s_dealer2 at 10.25,1,1,0,reproduced
+exp6,Table 5 Dealer 1: gross early payments at 10.25,255,255,0,reproduced
+exp6,Table 5 Dealer 2: s_dealer1 at 10.25,0,0,0,reproduced
+exp6,Table 5 Dealer 2: s_dealer2 at 10.25,0.02,0.019664106,0.00033589368,reproduced
+exp6,Table 5 Dealer 2: gross early payments at 10.25,24.36,24.359693,0.0003072411,reproduced
+exp6,closed-form cut-off Dealer 1 (F.1),10.0673,10.067301,6.1889898e-07,reproduced
+exp6,closed-form cut-off Dealer 2 (F.1),10.64109,10.641094,4.1523674e-06,reproduced
+exp6,t_2 at 10.25 injected at Dealer 2,0.019664,0.019664106,1.0632419e-07,reproduced
+exp6,criterion (F.1) agrees with least equilibrium around both cut-offs,1,1,0,reproduced
+exp6,no split of a budget below min cut-off restores full payment,1,1,0,reproduced
+exp6,low equilibrium still exists at the infimum (number of equilibria > 1),1,1,0,reproduced
+exp6,marginal pound at the freeze: Dealer 1,0,0,0,reproduced
+exp6,marginal pound at the freeze: Dealer 2,0,0,0,reproduced
+exp6,marginal pound at the freeze: Correspondent,0,0,0,reproduced
+exp6,marginal pound at the freeze: Client bank,1,1,1.0279564e-09,reproduced
+exp6,three-bank baseline gross early payment of Bank 3,2,2,0,reproduced
+exp6,three-bank cut-off Bank 3,2.255,2.2547077,0.000292319,reproduced
+exp6,three-bank cut-off Dealer 1,2.9,2.9003102,0.00031016448,reproduced
+exp6,three-bank cut-off Dealer 2,2.904,2.9042929,0.00029289862,reproduced
+exp6,Bank 3 cut-off = Dealer 1 cut-off / (1 + nu),2.2547077,2.2547077,1.4235045e-08,reproduced
+exp6,dealer slope m = 0.8 (1 + nu),1.029068,1.0290683,2.760248e-07,reproduced
+exp6,at 2.5 only the upstream injection restores the core,1,1,0,reproduced
+exp6,3 at Bank 3: Bank 3 pays in full,1,1,0,reproduced
+exp6,gross early settlement before 3 at Bank 3,2,2,0,reproduced
+exp6,gross early settlement after 3 at Bank 3,205,205,0,reproduced
+exp6,Table 6 1->2: early payments with 8 prefunded,24.4,24.404074,0.0040739519,reproduced
+exp6,Table 6 1->2: early payments with full prefunding,255,255,0,reproduced
+exp6,Table 6 2->1: early payments with 8 prefunded,255,255,0,reproduced
+exp6,Table 6 2->1: early payments with full prefunding,255,255,0,reproduced
+exp6,Table 6 3->1: early payments with 8 prefunded,22,22,0,reproduced
+exp6,Table 6 3->1: early payments with full prefunding,22,22,0,reproduced
+exp6,Table 6 2->4: early payments with 8 prefunded,30,30,0,reproduced
+exp6,Table 6 2->4: early payments with full prefunding,30,30,0,reproduced
+exp6,rho(M) with 8 prefunded on 2->1,1.067,1.0667645,0.00023547083,reproduced
+exp6,prefunding cut-off 1->2,8.272,8.2724106,0.00041064981,reproduced
+exp6,prefunding cut-off 2->1,7.826,7.8263423,0.00034229399,reproduced
+exp6,cut-off 2->1 = Q_D1/(1+nu_1),7.8263422,7.8263423,5.0582702e-08,reproduced
+exp6,prefunding saving vs direct injection at Dealer 1,0.22,0.22259774,0.0025977384,reproduced
+exp6,full prefunding 1->2: rho(M) = 0,0,0,0,reproduced
+exp6,full prefunding 1->2: unique equilibrium,1,1,0,reproduced
+exp6,full prefunding 2->1: rho(M) = 0,0,0,0,reproduced
+exp6,full prefunding 2->1: unique equilibrium,1,1,0,reproduced
+exp6,full prefunding 3->1 preserves the three dealer-core equilibria,3,3,0,reproduced
+exp6,full prefunding 2->4 preserves the three dealer-core equilibria,3,3,0,reproduced
+exp6,prefunding the client's receipt: client fraction one in the freeze,1,1,0,reproduced
+exp6,prefunding the client's receipt: client fraction one in every equilibrium,1,1,0,reproduced

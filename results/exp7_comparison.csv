@@ -1,0 +1,47 @@
+experiment,metric,paper,replication,abs_diff,verdict
+exp7,c = ln(mu) = 0.5,0.5,0.5,0,reproduced
+exp7,c cross-check with scipy.stats.expon,0.5,0.5,0,reproduced
+exp7,h = omega c (million),2,2,0,reproduced
+exp7,nu = psi c,0.1,0.1,0,reproduced
+exp7,common interest bill A,10,10,0,reproduced
+exp7,additional insured premium A,0.2,0.2,0,reproduced
+exp7,complete interim bill A,10.2,10.2,0,reproduced
+exp7,h_dep A,12.2,12.2,0,reproduced
+exp7,common interest bill B,10,10,0,reproduced
+exp7,additional insured premium B,0.8,0.8,0,reproduced
+exp7,complete interim bill B,10.8,10.8,0,reproduced
+exp7,h_dep B,12.8,12.8,0,reproduced
+exp7,"best-response A: [0.88 p_B + 12.4] at p_B in {0,50,90} (abs gap)",0,1.4210855e-14,1.4210855e-14,reproduced
+exp7,"best-response B: [0.88 p_A + 11.8] at p_A in {0,50,90} (abs gap)",0,0,0,reproduced
+exp7,strategic contraction modulus,0.88,0.88,1.110223e-16,reproduced
+exp7,mechanical contraction modulus,0.8,0.8,0,reproduced
+exp7,equilibrium p_A,100,100,0,reproduced
+exp7,equilibrium p_B,99.8,99.8,0,reproduced
+exp7,fixed point reached from the top corner (abs gap),0,0,0,reproduced
+exp7,Bank B receipts,80,80,0,reproduced
+exp7,Bank B cash,112.6,112.6,0,reproduced
+exp7,Bank B retains (= target 12.8),12.8,12.8,3.5527137e-15,reproduced
+exp7,Bank A receipts,79.84,79.84,0,reproduced
+exp7,Bank A cash,112.44,112.44,0,reproduced
+exp7,Bank A retains,12.44,12.44,1.7763568e-15,reproduced
+exp7,Bank A reserve target,12.216,12.216,0,reproduced
+exp7,Bank A slack,0.224,0.224,1.5820678e-15,reproduced
+exp7,max feasible early payment A,100,100,0,reproduced
+exp7,max feasible early payment B,100,100,0,reproduced
+exp7,Bank B withholds,0.2,0.2,2.8310687e-15,reproduced
+exp7,mechanical payment A,100,100,0,reproduced
+exp7,mechanical payment B,100,100,0,reproduced
+exp7,final principal unpaid A,0,0,0,reproduced
+exp7,final principal unpaid B,0,0,0,reproduced
+exp7,closed-form band lower edge,32.48085,32.480851,1.0638298e-06,reproduced
+exp7,scanned band lower edge (bisection),32.48085,32.480851,1.0643977e-06,reproduced
+exp7,scanned band upper edge (grid),32.8,32.795,0.005,reproduced
+exp7,B withholds 32.8 - e throughout the band (max abs gap),0,7.1054274e-15,7.1054274e-15,reproduced
+exp7,counterfactual 20bp at B's insured share: bill of B,10.4,10.4,0,reproduced
+exp7,counterfactual 20bp at B's insured share: p_B (full early settlement),100,100,0,reproduced
+exp7,counterfactual 20bp at B's insured share: p_A,100,100,0,reproduced
+exp7,counterfactual 40bp at A's insured share: bill of B,10.4,10.4,0,reproduced
+exp7,counterfactual 40bp at A's insured share: p_B (full early settlement),100,100,0,reproduced
+exp7,counterfactual 40bp at A's insured share: p_A,100,100,0,reproduced
+exp7,B still withholds when the reserve released is below 0.2 (all grid points),1,1,0,reproduced
+exp7,B pays in full when the reserve released is at least 0.2,1,1,0,reproduced

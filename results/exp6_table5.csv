@@ -1,0 +1,5 @@
+recipient,cutoff_Q,s_dealer1_at_10.25,s_dealer2_at_10.25,gross_early_payments_at_10.25
+Dealer 1,10.067301,1,1,255
+Dealer 2,10.641094,0,0.019664106,24.359693
+Correspondent,inf,0,0,22
+Client bank,inf,0,0,30

@@ -1,0 +1,7 @@
+budget,recipient,core_restored,s_dealer1,s_dealer2,s_bank3,gross_early_payments
+2.5,Dealer 1,False,0.010985572,0,0.4,3.0985572
+2.5,Dealer 2,False,0,0.009575632,0.4,2.9575632
+2.5,Bank 3,True,1,1,0.9,204.5
+3,Dealer 1,True,1,1,0.4,202
+3,Dealer 2,True,1,1,0.4,202
+3,Bank 3,True,1,1,1,205
